@@ -1,0 +1,14 @@
+:root {
+  --sp-bg: #f8f9fa;
+  --sp-surface: #ffffff;
+  --sp-border: #e5e7eb;
+  --sp-text: #111827;
+  --sp-text-muted: #6b7280;
+  --sp-primary: #0f9b8e;
+  --sp-primary-weak: rgba(15, 155, 142, 0.12);
+  --sp-danger: #ef4444;
+  --sp-danger-weak: rgba(239, 68, 68, 0.12);
+  --sp-radius-card: 24px;
+  --sp-radius-pill: 9999px;
+  --sp-shadow-card: 0 8px 24px rgba(15, 23, 42, 0.08);
+}

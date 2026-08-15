@@ -1,0 +1,9 @@
+{
+  "name": "@safepulse/config",
+  "private": true,
+  "version": "1.0.0",
+  "exports": {
+    "./tsconfig/base": "./tsconfig/base.json",
+    "./eslint/base": "./eslint/base.cjs"
+  }
+}

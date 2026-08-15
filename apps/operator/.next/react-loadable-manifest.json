@@ -1,0 +1,14 @@
+{
+  "..\\..\\src\\components\\common\\MapContainer.tsx -> leaflet": {
+    "id": "..\\..\\src\\components\\common\\MapContainer.tsx -> leaflet",
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_leaflet_dist_leaflet-src_js.js"
+    ]
+  },
+  "app\\page.tsx -> ../../../src/components/operator/ArcConsole": {
+    "id": "app\\page.tsx -> ../../../src/components/operator/ArcConsole",
+    "files": [
+      "static/chunks/_app-pages-browser_src_components_operator_ArcConsole_tsx.js"
+    ]
+  }
+}
